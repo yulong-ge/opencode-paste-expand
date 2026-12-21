@@ -1,5 +1,7 @@
 # opencode-paste-expand
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 TUI plugin for [OpenCode](https://opencode.ai): paste once to insert a collapsed `[Pasted ~N lines]` placeholder, paste again to expand it back to the original text — matching the Claude Code workflow.
 
 ## Behavior
@@ -73,4 +75,4 @@ Start with [AGENTS.md](AGENTS.md). Development rules and checks live in [docs/co
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT + NO CLAUDE License.
